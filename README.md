@@ -1,7 +1,7 @@
 # Skeleton Shopify Theme
-### A bare-bones development starter for Shopify theme development
+### A bare-bones Shopify theme framework
 
-A minimal starting point for Shopify theme development with only the essential files and structure required to upload and run a theme.
+This is the minimal starting point for Shopify theme development with only the essential files and structure required to upload and run a theme.
 
 ## Purpose
 
